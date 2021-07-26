@@ -1,1 +1,10 @@
 Welcome to the RollBound wiki!
+
+## [Database Schema](https://github.com/AnthonyCost/RollBound/wiki/Database-Schema-and-Backend-Routes)
+The express database schema and backend routes for RollBound
+
+## [Wireframe and Frontend Routes](https://github.com/AnthonyCost/RollBound/wiki/Wireframe-and-FrontEnd-Routes)
+The wireframe and frontend routes for RollBound
+
+## [MVP Feature List](https://github.com/AnthonyCost/RollBound/wiki/MVP-Feature-List)
+The minimum viable product for RollBound
