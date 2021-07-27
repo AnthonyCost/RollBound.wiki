@@ -3,3 +3,12 @@
 ## Backend Routes
 ### authentication / authorization
 > - `route here` - something else here
+
+### users
+> - `route here` - something else here
+
+### characters
+> - `route here` - something else here
+
+### campaigns
+> - `route here` - something else here
