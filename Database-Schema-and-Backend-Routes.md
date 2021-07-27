@@ -15,6 +15,7 @@
 > - `GET /api/users/int:id` - Returns a specific user
 
 ### campaigns
+> - `GET /api/campaigns` - Returns a list of all of the campaigns that are active
 > - `GET /api/users/int:id/campaigns` - Grabs all of the campaigns associated to a specific user
 > - `GET /api/users/int:id/campaigns/int:id` - Grabs a specific campaign associated to a specific user
 > - `POST /api/users/int:id/campaigns/newCampaign` - Creates a new campaign tied to a specific user
