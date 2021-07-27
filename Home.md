@@ -1,4 +1,5 @@
-Welcome to the RollBound wiki!
+# RollBound
+Welcome to the RollBound wiki! RollBound is a semi-clone of d&d beyond where users can create stories and other users can join those stories as playable characters. This is a passion project since d&d is a big part of my life. 
 
 ## [Database Schema and Backend Routes](https://github.com/AnthonyCost/RollBound/wiki/Database-Schema-and-Backend-Routes)
 The express database schema and backend routes for RollBound
