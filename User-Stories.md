@@ -24,9 +24,9 @@
         * When I click on the Demo button, it will log me in as demo user and redirect me to the home page.
 
 ## Log Out
-* describe
-    * stuff
-        * like this
+* As a logged in user, when I would like to log out I would like to see a button on the top of the page that can log me out and redirect me to the unauthorized splash page.
+    * While on any page:
+        * I can log out when I click on the log out button and be redirected to the unauthorized home page.
 
 ## Campaigns
 * describe
