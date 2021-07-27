@@ -49,7 +49,13 @@
         * I do not want to see the edit button. 
 * As a logged in user, I would like to delete a campaign and have it render on the home page.
     * While I am on the home page, my campaigns page, or the campaign's profile page:
-        * like this
+        * I would like to see a button that says "delete"
+        * Once I click this button, I would like to see a modal render asking me if I want to delete this campaign with a confirm or cancel button.
+        * If I click the cancel button:
+            * The modal goes away
+        * If I click the confirm button:
+            * The modal goes away
+            * I am redirected to the home page where the campaign should no longer be present
     * While I am on the home page, my campaigns page, or the campaign's profile page but do not host the campaign:
         * I do not want to see the delete button. 
 
