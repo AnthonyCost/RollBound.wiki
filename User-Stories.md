@@ -33,13 +33,18 @@
     * While I am either on the home page or my campaigns page:
         * I would like to see a button named "Create a Campaign".
         * Once I click this button, I am redirected to a form where I fill out information regarding the campaign's title, cover image, and description.
-            * If I fill out invalid information or miss a field:
+            * If I fill out the form with invalid information or miss a field:
                  * I would like the website to tell me where I need to correct my information.
                  * I would like to try again without having to refill the form.
         * Once I submit this information, I would then like to be redirected to the campaign's profile page which I just created.
 * As a logged in user, I would like to update a campaign and have it render on the home page.
     * While I am on the home page, my campaigns page, or the campaign's profile page:
-        * like this
+        * I would like to see a button named "Edit".
+        * Once I click the button, I would like to be redirected to a form with the fields filled with the information the campaign currently has.
+             * If I fill out the form with invalid information or miss a field:
+                 * I would like the website to tell me where I need to correct my information.
+                 * I would like to try again without having to refill the form.
+        * Once I submit this information, I would then like to be redirected to the campaign's profile page which I just updated.
     * While I am on the home page, my campaigns page, or the campaign's profile page but do not host the campaign:
         * I do not want to see the edit button. 
 * As a logged in user, I would like to delete a campaign and have it render on the home page.
