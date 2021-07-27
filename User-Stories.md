@@ -8,14 +8,20 @@
         * I would like to try again without having to refill the entire form.
 
 ## Log In
-* describe
-    * stuff
-        * like this
+* As a returning visitor to RollBound, I would like to log in to the website
+    * When I am on the /login page: 
+        * I would like to enter my email and password into the form.
+        * I would like to be redirected to the home page as the account I logged in with after I enter the correct information.
+    * When I enter nothing or incorrect information into the login form: 
+        * If I entered nothing, I would like the website to display information telling me that I am missing information in the areas I missed.
+        * If I entered incorrect information, I would like the website to tell me that I entered in correct information in the areas that are incorrect.
+        * I would like to try again without having to refill the entire form.
 
 ## Demo User
-* describe
-    * stuff
-        * like this
+* As a new visitor to Rollbound, I would like to see a button that reads "Demo" that signs up and logs me in as a demo user.
+    * Whether I am on /login or /signup:
+        * I would like to see a button that reads "Demo".
+        * When I click on the Demo button, it will log me in as demo user and redirect me to the home page.
 
 ## Log Out
 * describe
