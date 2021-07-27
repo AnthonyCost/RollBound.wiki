@@ -1,6 +1,6 @@
 ## Sign Up
 * As a new visitor to RollBound, I would like to sign up and log in to the website
-    * When I am on the /signup page: 
+    * When I am on the `/signup` page: 
         * I would like to enter my desired username, email, image url for my account profile picture, and password.
         * Once I submit this information, I would like to be redirected to the home page and be logged in as my new account.
     * When I enter nothing into the signup form: 
