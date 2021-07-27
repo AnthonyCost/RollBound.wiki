@@ -1,4 +1,4 @@
 ## Sign Up
-* describe
-** stuff
-*** like this
+- describe
+-- stuff
+--- like this
