@@ -2,7 +2,11 @@
 
 ## Backend Routes
 ### authentication / authorization
-> - `route here` - something else here
+> - `POST /api/auth/signup` - Registers a new user
+> - `POST /api/auth/login` - Logs in a user
+> - `GET /api/auth` - authenticates a user
+> - `GET /api/auth/unauthorized` - returns unauthorized JSON
+> - `GET /api/auth/logout` - logs the user out
 
 ### users
 > - `route here` - something else here
