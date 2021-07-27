@@ -76,6 +76,8 @@
                  - I would like the website to tell me where I need to correct my information.
                  - I would like to try again without having to refill the form.
         * Once I submit this information, I would then like to be redirected to the character's profile page which I just updated.
+    * While I am on a character's profile page but did not create it:
+        * I do not want to see the edit button. 
 * As a logged in user, I would like to delete a character and have it render on the my characters page.
     * While I am on the my characters page, or the character's profile page:
         * I would like to see a button that says "delete"
