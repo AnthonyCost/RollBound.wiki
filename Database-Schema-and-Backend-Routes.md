@@ -13,7 +13,11 @@
 > - `GET /api/users/int:id` - Returns a specific user
 
 ### characters
-> - `route here` - something else here
+> - `GET /api/users/int:id/characters` - Grabs all of the characters associated to a specific user
+> - `GET /api/users/int:id/characters/int:id` - Grabs a specific character associated to a specific user
+> - `POST /api/users/int:id/characters/newCharacter` - Creates a new character tied to a specific user
+> - `PUT /api/users/int:id/characters/int:id` - Updates information on a specific character associated to a specific user
+> - `DELETE /api/users/int:id/characters/int:id` - Destroys a specific character associated to a specific user
 
 ### campaigns
 > - `route here` - something else here
