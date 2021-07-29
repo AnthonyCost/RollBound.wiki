@@ -1,4 +1,4 @@
-![RollBound Express Schema](https://user-images.githubusercontent.com/35717793/127067975-41bac456-12d6-45df-a0fd-b81e2d2d88ec.png)
+![RollBound Express Schema](https://user-images.githubusercontent.com/35717793/127520007-c63339a6-cc5d-4588-b560-6696785004af.png)
 
 [//]: <> (Need to add joins table relationships in the backend routes for characters joining campaigns)
 
